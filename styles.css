@@ -1,0 +1,141 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; 
+  align-items: center;   
+  background: #d8dade;     
+}
+
+.container {
+  width: 320px;
+  height: 400px;
+  background: rgb(255, 255, 255);
+  position: relative;
+  border-radius: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+    height: 130px;
+    width: 320px;
+    background: rgb(59, 111, 245);
+    border-radius: 20px 20px 0 0; 
+}
+
+.profile {
+    display: flex;
+    justify-content: center;
+    margin-top: -100px;
+}
+
+.profile img {
+    width: 130px;
+    height: auto;
+    border-radius: 50%;
+    border: 4px solid rgb(59, 111, 245);
+}
+
+.description{
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+}
+
+.desc{
+    font-size: 15px;
+    margin-top: 1px;
+}
+
+.description h3{
+    margin-bottom: 5px;
+}
+
+.socials{
+    display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.socials button {
+  width: 30px;          
+  height: auto;
+  padding: 0;
+  border: none;
+  border-radius: 50%;   
+
+
+}
+
+.socials button img {
+  width: 30px;       
+  height: auto;
+  margin-top: -10px;
+  border-radius: 40%;   
+}
+
+.button {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.btn {
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  padding:  10px 30px;
+  border-radius: 20px;
+  color: white;
+  background: #2563eb;
+  border: none;
+}
+
+.btn:hover {
+  background: #e0e0e0;
+  color: #1e4ed8;
+  box-shadow: 0 0 12px rgba(59, 111, 245, 0.7);
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.stats {
+  display: flex;
+  margin-top: 15px;
+  justify-content: center;
+}
+
+.stat-btn {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+
+  background: none;
+  border: none;
+  color: #0d0d0d;
+  font-size: 12px;
+  padding: 2px 2px;
+  
+}
+
+.stat-btn img {
+  width: 16px;
+  height: 16px;
+
+  top: 1px; 
+}
+
+.divider {
+  width: 1px;
+  height: 18px;
+  background: #d1d5db;
+}
